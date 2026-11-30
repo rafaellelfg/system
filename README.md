@@ -1,5 +1,5 @@
 
-# Real Estate Management System 🏢
+# Real Estate Management System 
 
 A web-based Real Estate Management System designed to handle property listings, client registrations, staff management, and real estate deals. 
 
